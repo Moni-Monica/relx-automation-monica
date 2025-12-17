@@ -1,0 +1,33 @@
+{
+  "name": "cheapflights-automation",
+  "version": "1.0.0",
+  "description": "WebDriverIO automation tests for CheapFlights.com.au",
+  "main": "index.js",
+  "scripts": {
+    "test": "wdio run wdio.conf.js",
+    "test:logo": "wdio run wdio.conf.js --spec test/logo-login.test.js",
+    "test:search": "wdio run wdio.conf.js --spec test/flight-search.test.js",
+    "test:results": "wdio run wdio.conf.js --spec test/search-results.test.js",
+    "convert:excel": "node convert-md-to-excel.js",
+    "improve:excel": "node improve-excel-test-cases.js",
+    "combine:excel": "node combine-excel-sheets.js"
+  },
+  "keywords": [
+    "webdriverio",
+    "automation",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@wdio/cli": "^8.32.0",
+    "@wdio/local-runner": "^8.32.0",
+    "@wdio/mocha-framework": "^8.32.0",
+    "@wdio/spec-reporter": "^8.32.0",
+    "chromedriver": "140.0.0",
+    "wdio-chromedriver-service": "^8.1.1"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
